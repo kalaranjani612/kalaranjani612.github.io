@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title desc">
+  <title id="title">KR monogram</title>
+  <desc id="desc">Geometric navy and cyan monogram for Kala Ranjani's developer portfolio.</desc>
+  <rect x="8" y="8" width="64" height="64" fill="#55e6f2" stroke="#d9faff" stroke-width="2"/>
+  <path d="M25 23v34M25 40l18-17M25 40l19 17" fill="none" stroke="#071827" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M48 57V23h10c8 0 12 4 12 11 0 6-3 10-9 11l10 12" fill="none" stroke="#071827" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
