@@ -1,21 +1,28 @@
-# Kala Ranjani — Portfolio Website
+# Kala Ranjani — Personal Portfolio
 
-A responsive Neo-Brutalist developer portfolio built with plain HTML, CSS and JavaScript.
+A personal portfolio showcasing my projects, interests, and journey in technology.
+
+🌐 **Live website:** [kalaranjani612.github.io](https://kalaranjani612.github.io)
+
+## Built with
+
+- HTML
+- CSS
+- JavaScript
 
 ## Run locally
-1. Extract the ZIP file.
-2. Open the `kala-portfolio` folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the VS Code **Live Server** extension.
-4. Edit `index.html` for content, `style.css` for appearance and `script.js` for interactions.
 
-## Before publishing
-- Confirm that the GitHub profile URL is correct and public.
-- Add GitHub repository links to each project when those repositories are ready.
-- Add a final, verified PDF resume as `assets/Kala_Ranjani_Resume.pdf` and add a resume button if desired.
-- Review all project descriptions and technical claims for accuracy.
-- Deploy the folder using GitHub Pages, Netlify or Vercel (static site).
+1. Clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser, or run it with the VS Code Live Server extension.
 
-## Files
-- `index.html` — page structure and portfolio content
-- `style.css` — responsive navy/cyan visual design
-- `script.js` — mobile navigation, current year and scroll reveal
+## Project structure
+
+- `index.html` — portfolio content and page structure
+- `style.css` — layout, styling, and responsive design
+- `script.js` — interactive features
+- `assets/` — profile image and logo
+
+---
+
+*Thanks for visiting!*
